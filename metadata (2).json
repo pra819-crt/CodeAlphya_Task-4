@@ -1,0 +1,6 @@
+{
+  "name": "Object Detection and Tracking Hub",
+  "description": "An interactive academic sandbox, custom Python code generator, and live performance simulator for OpenCV, YOLOv8, and Deep SORT real-time object tracking and detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
